@@ -1,0 +1,52 @@
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  align-items: center;              /* tengah vertikal */
+  justify-content: space-between;
+  padding: 14px 48px;
+  background-color: #0077b6;
+  color: #ffffff;
+  height: 64px;                     /* tinggi konsisten */
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+/* Menu */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Item menu */
+.nav-menu li {
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+/* Hover effect */
+.nav-menu li:hover {
+  color: #caf0f8;
+}
+
+/* Logout */
+.logout {
+  font-weight: 600;
+  color: #ffdddd;
+}
+
+.logout:hover {
+  color: #ffffff;
+}

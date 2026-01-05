@@ -1,0 +1,141 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* ===== Logout Modal - Tema Travel Biru Laut ===== */
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 60, 90, 0.6); /* biru laut transparan */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.modal h2 {
+  color: #005f8f; /* biru laut */
+  margin-bottom: 8px;
+}
+
+.modal p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* Tombol */
+.modal-actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.modal-actions button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+/* Tombol Batal */
+.modal-actions button:first-child {
+  background-color: #ecf0f3;
+  color: #333;
+}
+
+.modal-actions button:first-child:hover {
+  background-color: #dce3e8;
+}
+
+/* Tombol Logout - Biru Laut */
+.danger {
+  background: linear-gradient(135deg, #0077b6, #0096c7);
+  color: white;
+}
+
+.danger:hover {
+  background: linear-gradient(135deg, #005f8f, #0077b6);
+}
+/* ===== Animasi Modal ===== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Terapkan animasi */
+.overlay {
+  animation: fadeIn 0.25s ease-out;
+}
+
+.modal {
+  animation: scaleIn 0.25s ease-out;
+}

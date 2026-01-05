@@ -1,0 +1,110 @@
+/* BOOKING */
+.booking-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+.booking-form {
+  background: #f8fbff;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.booking-form h2 {
+  margin-bottom: 20px;
+  color: #005f8f;
+}
+
+.booking-form label {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Guest Control */
+.guest-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.guest-control button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: #0077b6;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.btn-book {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0077b6, #0096c7);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* SUMMARY */
+.booking-summary {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.image-placeholder {
+  height: 200px;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+  border-radius: 14px;
+  position: relative;
+}
+
+.image-placeholder::after {
+  content: "Bali Destination";
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  color: white;
+  font-weight: bold;
+  background: rgba(0,0,0,0.4);
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+
+.total {
+  margin-top: 20px;
+}
+
+.total h3 {
+  color: #0077b6;
+}
+.booking-form,
+.booking-summary {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-form:hover,
+.booking-summary:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
